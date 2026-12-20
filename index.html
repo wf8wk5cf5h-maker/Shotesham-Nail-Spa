@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <meta name="description" content="A little thank you for your nail appointment at Shotesham Nail Spa.">
+  <title>Leave a little thank you | Shotesham Nail Spa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italianno&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; --cream:#f5f1e9; --paper:#fffdf9; --ink:#292923; --sage:#87917c; --sage-dark:#68735f; --line:#e7e0d5; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100svh; padding:28px 18px; display:grid; place-items:center; background:var(--cream); color:var(--ink); font-family:'DM Sans',sans-serif; }
+    .card { width:min(100%,430px); background:var(--paper); border:1px solid var(--line); border-radius:26px; padding:34px 25px 27px; text-align:center; box-shadow:0 16px 50px rgba(53,48,37,.07); }
+    .eyebrow { font-size:10px; letter-spacing:.24em; text-transform:uppercase; color:var(--sage-dark); font-weight:700; }
+    h1 { margin:8px 0 0; font-family:'Italianno',cursive; font-size:clamp(48px,13vw,64px); line-height:1; font-weight:400; }
+    .rule { width:42px; height:1px; background:#b7bcae; margin:19px auto 20px; }
+    .intro { max-width:300px; margin:0 auto; font-size:14px; line-height:1.75; color:#66665e; }
+    .prompt { margin:27px 0 14px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; }
+    .amounts { display:grid; grid-template-columns:1fr 1fr; gap:11px; }
+    .amount { display:flex; align-items:center; justify-content:center; min-height:62px; border:1px solid #d9dfd2; border-radius:13px; background:#f1f3ed; color:#394033; text-decoration:none; font-size:19px; font-weight:600; transition:background .15s, transform .15s; }
+    .amount:hover { background:#e7ecdf; transform:translateY(-1px); }
+    .amount:focus-visible { outline:3px solid #aab59e; outline-offset:3px; }
+    .secure { display:flex; justify-content:center; align-items:center; gap:7px; margin:17px 0 0; color:#77776e; font-size:11px; }
+    .secure svg { width:13px; height:13px; }
+    .thanks { margin:25px 0 0; font-family:'Italianno',cursive; font-size:31px; color:var(--sage-dark); }
+    .brand { margin-top:5px; font-size:9px; letter-spacing:.2em; text-transform:uppercase; color:#88877d; }
+    @media (max-width:360px) { .card { padding:29px 19px 24px; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">A little thank you</div>
+    <h1>Shotesham Nail Spa</h1>
+    <div class="rule"></div>
+    <p class="intro">Thank you for visiting. If you’ve enjoyed your appointment and would like to leave a little tip, it’s always very much appreciated.</p>
+    <p class="prompt">Choose an amount</p>
+    <div class="amounts" aria-label="Choose your tip amount">
+      <a class="amount" href="https://pay.sumup.com/r/s/QWJ964VZ">£1</a>
+      <a class="amount" href="https://pay.sumup.com/r/s/QBE6ZNK9">£2</a>
+      <a class="amount" href="https://pay.sumup.com/r/s/QLGZWT80">£3</a>
+      <a class="amount" href="https://pay.sumup.com/r/s/QMVCJTZC">£5</a>
+    </div>
+    <div class="secure">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg>
+      Secure payment powered by SumUp
+    </div>
+    <div class="thanks">Thank you so much</div>
+    <div class="brand">Shotesham Nail Spa</div>
+  </main>
+</body>
+</html>
